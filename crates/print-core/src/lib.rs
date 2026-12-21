@@ -104,7 +104,9 @@ pub fn filter_services(category: &str, query: &str) -> Vec<&'static PrintService
     let q_norm = query.trim().to_ascii_lowercase();
     SERVICES
         .iter()
-        .filter(|s| cat_norm.is_empty() || cat_norm == "all" || s.category.to_ascii_lowercase() == cat_norm)
+        .filter(|s| {
+            cat_norm.is_empty() || cat_norm == "all" || s.category.to_ascii_lowercase() == cat_norm
+        })
         .filter(|s| {
             q_norm.is_empty()
                 || s.title.to_ascii_lowercase().contains(&q_norm)
