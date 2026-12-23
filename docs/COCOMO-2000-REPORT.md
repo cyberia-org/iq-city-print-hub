@@ -44,3 +44,36 @@
 | COCOMO II.2000 — Nominal | 1.034 | 3.05 | 463.6 | 5.23 | 0.58 | **$34,314** | **29,16,668** |
 | COCOMO II.2000 — Classical Calibrated | 1.034 | 1.44 | 219.0 | 4.12 | 0.35 | **$16,207** | **13,77,585** |
 | **COCOMO II.2000 — AI-Tools Calibrated** | **1.034** | **0.65** | **98.5** | **3.20** | **0.20** | **$7,289** | **6,19,541** |
+
+<!-- BEGIN_BRAIN_DATA_ADDENDUM -->
+
+---
+
+## Antigravity Brain Data & AI Session Telemetry (`COCOMO II.2000 AI-Tools Calibrated Addendum`)
+
+> Measured from `/home/userland/.gemini/antigravity-cli/brain` across **2** attributed AI session(s) and enriched via `gh` for `cyberia-org/iq-city-print-hub`.
+
+| Metric | Value |
+| :--- | ---: |
+| **GitHub Repository (`gh`)** | [`cyberia-org/iq-city-print-hub`](https://github.com/cyberia-org/iq-city-print-hub) (Public, `326 KB` on GitHub) |
+| **Primary Language (`gh`)** | `HTML` |
+| **Attributed AI Sessions** | **2** |
+| **Deduplicated Brain Data** | **0.98 MB** (`1,001.4 KB`) |
+| **Raw Brain On-Disk Footprint** | 1.26 MB (`1,291.1 KB`) |
+| **Estimated AI Tokens (`chars / 4`)** | **16,654** tokens |
+| **Recorded Tool Calls** | 0 |
+| **Brain Density (`KB / Code SLOC`)** | `1.12 KB/SLOC` (`18.7 tokens/SLOC`) |
+| **Brain-to-GitHub Repo Size Ratio** | `3.07x` |
+| **COCOMO II.2000 AI-Tools Calibrated Cost** | **$6,088** (`5,17,454 INR`, `0.54 PM`) |
+| **Brain-Weighted Pro LLM Allocation (1.15% share)** | **$4** (`345 INR`) |
+
+### Brain Data Category Breakdown (Deduplicated)
+
+| Brain Category | Size (KB) | Size (MB) | Share |
+| :--- | ---: | ---: | ---: |
+| Transcripts (`transcript_full.jsonl`) | 146.8 KB | 0.14 MB | 14.7% |
+| Steps, Tasks & Messages | 69.4 KB | 0.07 MB | 6.9% |
+| Scratch Scripts (`scratch/`) | 116.2 KB | 0.11 MB | 11.6% |
+| Artifacts & Media (`.md`, `.png`, `.jpg`) | 669.0 KB | 0.65 MB | 66.8% |
+
+<!-- END_BRAIN_DATA_ADDENDUM -->
