@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COCOMO II.2000 Report — 🖨️ IQ City Print Hub</title>
+  <style>
+    :root { --bg:#0b1117; --card:#141d27; --border:rgba(6,182,212,0.28); --text:#f8fafc; --muted:#cbd5e1; --accent:#06b6d4; --emerald:#10b981; --hi:rgba(6,182,212,0.14); }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    .wrap { max-width:1060px; margin:0 auto; padding:2rem 1.25rem 3.5rem; }
+    a { color:#67e8f9; text-decoration:none; } a:hover { text-decoration:underline; }
+    .nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; margin-bottom:1.5rem; font-size:.92rem; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:1.25rem; margin-bottom:1.25rem; }
+    h1 { margin:.2rem 0 .5rem; font-size:1.65rem; }
+    h2 { margin:1.6rem 0 .7rem; font-size:1.18rem; color:#67e8f9; }
+    p.sub { color:var(--muted); margin:.25rem 0 1rem; }
+    .table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    table { width:100%; border-collapse:collapse; font-size:.9rem; }
+    th, td { padding:.55rem .65rem; border-bottom:1px solid var(--border); text-align:left; }
+    th { color:var(--muted); font-weight:600; white-space:nowrap; }
+    .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+    tr.highlight { background:var(--hi); }
+    code { background:#182635; padding:.12rem .35rem; border-radius:4px; font-size:.86em; color:var(--emerald); }
+    @media (max-width:520px) { .wrap { padding:1.25rem .85rem 2.5rem; } .card { padding:.9rem; } table { font-size:.82rem; } th, td { padding:.45rem .5rem; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <a href="./index.html">&larr; Back to 🖨️ IQ City Print Hub</a>
+      <a href="https://github.com/cyberia-org/iq-city-print-hub/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener">View Markdown Report on GitHub &rarr;</a>
+    </div>
+
+    <div class="card">
+      <h1>COCOMO II.2000 &amp; COCOMO 81 Engineering Report</h1>
+      <p class="sub"><strong>IQ City Print Hub</strong> (<code>cyberia-org/iq-city-print-hub</code>) &middot; Pure Rust + WebAssembly (GitHub Pages) &middot; Exchange rate: <code>85 INR = 1 USD</code></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Executive Metric</th><th class="num">Code &amp; Configs Only</th><th class="num">All Tracked Text</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Codebase Size</strong></td><td class="num"><strong>994 SLOC</strong> (10 files)</td><td class="num"><strong>1,034 SLOC</strong> (13 files)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; Nominal</strong></td><td class="num">2.92 PM &middot; 5.16 mo &middot; <strong>$32,857</strong> (27,92,831 INR)</td><td class="num">3.05 PM &middot; 5.23 mo &middot; <strong>$34,314</strong> (29,16,668 INR)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; Classical Calibrated</strong></td><td class="num">1.38 PM &middot; 4.07 mo &middot; <strong>$15,519</strong> (13,19,095 INR)</td><td class="num">1.44 PM &middot; 4.12 mo &middot; <strong>$16,207</strong> (13,77,585 INR)</td></tr>
+            <tr class="highlight"><td><strong>COCOMO II.2000 &mdash; AI-Tools Calibrated</strong></td><td class="num">0.62 PM &middot; 3.15 mo &middot; <strong>$6,979</strong> (5,93,236 INR)</td><td class="num">0.65 PM &middot; 3.20 mo &middot; <strong>$7,289</strong> (6,19,541 INR)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>1. Source Lines of Code (SLOC) Breakdown</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Component / Language</th><th class="num">Files</th><th class="num">SLOC</th></tr></thead>
+        <tbody>
+          <tr><td>Web Frontend (<code>web/index.html</code>, <code>web/styles.css</code>, <code>web/app.js</code>)</td><td class="num">3</td><td class="num"><strong>626</strong></td></tr>
+          <tr><td>Rust (<code>crates/print-core</code>, <code>crates/print-wasm</code>)</td><td class="num">2</td><td class="num"><strong>287</strong></td></tr>
+          <tr><td>Manifests &amp; CI/CD</td><td class="num">5</td><td class="num"><strong>81</strong></td></tr>
+          <tr><td>Markdown &amp; Metadata (<code>README.md</code>, <code>.gitignore</code>, <code>LICENSE</code>)</td><td class="num">3</td><td class="num"><strong>40</strong></td></tr>
+          <tr class="highlight"><td><strong>Code, Configs &amp; Build Subtotal</strong></td><td class="num"><strong>10</strong></td><td class="num"><strong>994</strong></td></tr>
+          <tr><td><strong>All Tracked Text Total</strong></td><td class="num"><strong>13</strong></td><td class="num"><strong>1,034</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. COCOMO II.2000 &amp; COCOMO 81 Estimates &mdash; Code &amp; Configs (K = 0.994 KSLOC)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th class="num">K</th><th class="num">Effort (PM)</th><th class="num">Hours (@152h)</th><th class="num">Schedule (mo)</th><th class="num">Team</th><th class="num">Cost (USD)</th><th class="num">Cost (INR)</th></tr></thead>
+        <tbody>
+          <tr><td>Basic COCOMO 81 &mdash; Organic</td><td class="num">0.994</td><td class="num">2.38</td><td class="num">362.5</td><td class="num">3.48</td><td class="num">0.69</td><td class="num"><strong>$26,830</strong></td><td class="num"><strong>22,80,544</strong></td></tr>
+          <tr><td>Basic COCOMO 81 &mdash; Semi-Detached</td><td class="num">0.994</td><td class="num">2.98</td><td class="num">452.9</td><td class="num">3.66</td><td class="num">0.81</td><td class="num"><strong>$33,523</strong></td><td class="num"><strong>28,49,479</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Nominal</td><td class="num">0.994</td><td class="num">2.92</td><td class="num">443.9</td><td class="num">5.16</td><td class="num">0.57</td><td class="num"><strong>$32,857</strong></td><td class="num"><strong>27,92,831</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Classical Calibrated</td><td class="num">0.994</td><td class="num">1.38</td><td class="num">209.7</td><td class="num">4.07</td><td class="num">0.34</td><td class="num"><strong>$15,519</strong></td><td class="num"><strong>13,19,095</strong></td></tr>
+          <tr class="highlight"><td>COCOMO II.2000 &mdash; AI-Tools Calibrated</td><td class="num">0.994</td><td class="num">0.62</td><td class="num">94.3</td><td class="num">3.15</td><td class="num">0.20</td><td class="num"><strong>$6,979</strong></td><td class="num"><strong>5,93,236</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. COCOMO II.2000 &amp; COCOMO 81 Estimates &mdash; All Tracked Text (K = 1.034 KSLOC)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th class="num">K</th><th class="num">Effort (PM)</th><th class="num">Hours (@152h)</th><th class="num">Schedule (mo)</th><th class="num">Team</th><th class="num">Cost (USD)</th><th class="num">Cost (INR)</th></tr></thead>
+        <tbody>
+          <tr><td>Basic COCOMO 81 &mdash; Organic</td><td class="num">1.034</td><td class="num">2.49</td><td class="num">377.8</td><td class="num">3.53</td><td class="num">0.70</td><td class="num"><strong>$27,965</strong></td><td class="num"><strong>23,77,000</strong></td></tr>
+          <tr><td>Basic COCOMO 81 &mdash; Semi-Detached</td><td class="num">1.034</td><td class="num">3.11</td><td class="num">473.4</td><td class="num">3.72</td><td class="num">0.84</td><td class="num"><strong>$35,038</strong></td><td class="num"><strong>29,78,213</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Nominal</td><td class="num">1.034</td><td class="num">3.05</td><td class="num">463.6</td><td class="num">5.23</td><td class="num">0.58</td><td class="num"><strong>$34,314</strong></td><td class="num"><strong>29,16,668</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Classical Calibrated</td><td class="num">1.034</td><td class="num">1.44</td><td class="num">219.0</td><td class="num">4.12</td><td class="num">0.35</td><td class="num"><strong>$16,207</strong></td><td class="num"><strong>13,77,585</strong></td></tr>
+          <tr class="highlight"><td>COCOMO II.2000 &mdash; AI-Tools Calibrated</td><td class="num">1.034</td><td class="num">0.65</td><td class="num">98.5</td><td class="num">3.20</td><td class="num">0.20</td><td class="num"><strong>$7,289</strong></td><td class="num"><strong>6,19,541</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+<!-- BEGIN_BRAIN_DATA_ADDENDUM_HTML -->
+<section id="brain-data-addendum" class="card" style="max-width:1060px;margin:1.25rem auto;padding:1.25rem;border:1px solid rgba(128,128,128,0.28);border-radius:12px;">
+  <h2 style="margin-top:0;">Antigravity Brain Data &amp; AI Session Telemetry</h2>
+  <p class="sub">Measured from <code>.gemini/antigravity-cli/brain</code> across <strong>2</strong> session(s) for <a href="https://github.com/cyberia-org/iq-city-print-hub" target="_blank" rel="noopener"><code>cyberia-org/iq-city-print-hub</code></a> (326 KB on GitHub).</p>
+  <div class="table-wrap" style="overflow-x:auto;">
+    <table style="width:100%;border-collapse:collapse;">
+      <thead><tr><th>Metric</th><th class="num" style="text-align:right;">Value</th></tr></thead>
+      <tbody>
+        <tr><td>Deduplicated Brain Data</td><td class="num" style="text-align:right;"><strong>0.98 MB</strong> (1,001.4 KB)</td></tr>
+        <tr><td>Raw Brain On-Disk Footprint</td><td class="num" style="text-align:right;">1.26 MB</td></tr>
+        <tr><td>Estimated AI Tokens (<code>chars / 4</code>)</td><td class="num" style="text-align:right;"><strong>16,654</strong></td></tr>
+        <tr><td>Recorded Tool Calls</td><td class="num" style="text-align:right;">0</td></tr>
+        <tr><td>Brain Density (<code>KB / Code SLOC</code>)</td><td class="num" style="text-align:right;">1.12 KB/SLOC</td></tr>
+        <tr><td>COCOMO II.2000 AI-Tools Calibrated Cost</td><td class="num" style="text-align:right;"><strong>$6,088</strong> (5,17,454 INR)</td></tr>
+        <tr class="highlight"><td>Brain-Weighted Pro LLM Allocation (1.15%)</td><td class="num" style="text-align:right;"><strong>$4</strong> (345 INR)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<!-- END_BRAIN_DATA_ADDENDUM_HTML -->
+</body>
+</html>

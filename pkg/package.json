@@ -1,0 +1,15 @@
+{
+  "name": "print-wasm",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "print_wasm_bg.wasm",
+    "print_wasm.js",
+    "print_wasm.d.ts"
+  ],
+  "main": "print_wasm.js",
+  "types": "print_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
